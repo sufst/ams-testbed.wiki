@@ -1,1 +1,1 @@
-Home page of the AMS and AMS Testbed Team
+Home page of the AMS Testbed Team
