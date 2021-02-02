@@ -1,5 +1,7 @@
 For generating data to test an AMS. Config file used to describe how to generate data
 
+Generates voltage, current and temperature values between 0 and given maximum, varied by a gaussian distribution for noise as described. Follows a triangle wave trend line for now, needs to be edited to reflect realistic data once we have a sample of that.
+
 ```yml
 data-path: "test_data"
 number-of-entries: 1000
@@ -22,6 +24,9 @@ temperature:
     standard-deviation: 2
     mean: 0
 ```
+
+To run
+`usage: test_data.py <configuration file>`
 
 Outputs a csv file
 
