@@ -2,6 +2,8 @@ For generating data to test an AMS. Config file used to describe how to generate
 
 Generates voltage, current and temperature values between 0 and given maximum, varied by a gaussian distribution for noise as described. Follows a triangle wave trend line for now, needs to be edited to reflect realistic data once we have a sample of real data.
 
+The data will be streamed to an AMS with serial connections as well as getting used for the simulation.
+
 ```yml
 data-path: "test_data"
 number-of-entries: 1000
